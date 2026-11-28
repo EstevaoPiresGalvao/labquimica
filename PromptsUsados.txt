@@ -1,0 +1,57 @@
+os prompts:
+
+Ao completar o jogo voce ganha um certificado na tela que voce é o mestre da POH e PH e escrito nisso vai ser a lore final que tambem sera escrito nesse certificado que ira aparecer na tela.. e faça um botao para voltar ao inicio. Aproveita e já manda ele em index.html
+
+as salas ainda estão juntas, quero que elas se separem pelo mapa, alias quero que voce ajeite no aviso que ao o bixo observar o player ele fica embaixo do pause. então bote em outro lugar, pode ser embaixo do que em cima.. depois disso me de todos os prompts que eu te mandei
+
+quero que as salas se separam trocam individualmente, e ao entrar no jogo há um bug no trailer que passa na interface que ele buga ao entrar resolva isto
+
+otimize o jogo para não ocorrer de lags repentinos no jogo no celular e notebook/computador, tambem quero que tire a textura do monstro para nao lagar tanto, revise tambem as perguntas e respostas das questões por favor
+
+no celular quando ocorre a morte ele trava tem como voce consertar isso? e tambem ver se há bugs e corriga
+
+alias quero que o player ao usar a corrida seja um pouco mais rapido, so para conseguir fugir do bixo, mas não tao rapido para o bixo nao conseguir pegar o player
+
+eu quero que agora a cada partida que voce morre os mapa trocam aleatoriamente(troca as salas de lugar e etc) junto das chaves e baterias
+
+coloque um botão que voce pode ligar e desligar a lanterna na hora que quiser.. faça isso para celular tambem
+
+quero que a bateria diminua um pouco mais rapido, ta muito lento a bateria descarregando
+
+quero que voce mude a textura da parede e do chão eu acho que esta muito feio.. as capivarinhas estão bonitas mas quero que voce bote uma textura nelas de pelucia como costuras por exemplo, quero que você faça salas com Eastereggs sobre a historia dentro do jogo que ainda vai ser desenvolvida, quero que tambem esse bilhetes que estão no chão sejam nas paredes e espalhados pelas salas criadas
+
+voce pode fazer com que quando o bixo ache a gente ele nos persiga, e quando ele estiver muito para tras ou me esconda em uma coluna muito longe ele para de nos seguir e volta a andar normalmente, ja as capivaras de pelucia quero que vc faça com que elas realmente pareçam como uma capivara de pelucia se puder
+
+oii claude, estou fazendo um codigo de um jogo e iniciei no gemini, você poderia me ajudar?
+
+o monstro esta muito feio eu quero que ele seja realmente MUITO assustador para que tenha uma maior imersão no jogo
+
+quero que voce me de separado e me diga a linha que devo colocar o codigo.. quero que você ajeite o tamanho das portas pq elas estão muito largas e ao entrar em algum lugar para se esconder ta meio estranho principalmente a caixa, e no armario podia diminuir o tamanho das grandes ao entrar tipo 4 como esta no modelo atual
+
+no armario a visão diminuiu! e nao era isso que eu queria por favor aumente a visão.. eu estou falando das linhas que atravessam a tela eu quero apenas 4
+
+eu quero que a lanterna tenha bateria.. e quando ela estiver fraca a lanterna começa a piscar e desliga.. para achar as lanternas elas ficam espalhadas por meio das salas e corredores, mas quero que deixe a bateria limitada, e tem chance de achar a bateria no armario ao abrir as gavetas tbm
+
+oi oi claude, voce pode adicionar ao apertar em entrar faça uma animação para entrar no jogo principal?
+
+na interface coloca tambem uma opção de colaboradores esse da foto é o hiago quero que voce bote o nome dele e no lado bote a foto, igual a dos outros mas a dos outros deixa em branco pq dps eu adiciono.. o nome do pessoal é: Rebecca, Danniel, Hiago, Estevão, Maria
+
+tem como voce fazer a aranha mais realista? e tambem os jumpscares não apareçam constantementes para não perder a graça
+
+na tela de pausa voce poderia fazer mais bonito pq eu sei que voce é incrivel nisso em questão de design
+
+ta lindo!! eu quero que tire os "--" e o "." para nao ficar tao feio se puder colocar virgula tudo bem.. eu quero que voce mude a capivara da interface ela ta muito diferente da do jogo pode fazer ela mais realista com uma capivara de pelucia?
+
+tira a demora que ele faz ao abrir a porta e nos puxa.. por favor.. ainda ta meio que o bixo kikando na hora de nos pegar na porta n sei se é bug ou não mas voce poderia resolver?
+
+oii chat vocẽ pode resolver o bug que esta acontecendo quando o bixo te pega no armario? ele fica meio que travando e tambem queria que voce deixa ele encarando por mais um tempinho nao tao grande para dar um suspense antes dele pegar o player
+
+]tem esses probleminhas da gaveta, onde a parte não aparece e eu gostaria que voce pudesse abrir as 3 gavetas e pode adicionar mais desses armarios ta bom? essa questão da parede é que ela aparece mesmo que voce nao esteja perto das salas, ai fica meio feio sabe.. se for colocar as paredes personalizadas apenas adicione quando é dentro da sala para não ficar feio e tem um canto direito inferior que pode adicionar mais uma sala que esta vazia, ai fica feio no mapa
+
+o jeito de se esconder não esta uma maravilha, quero que você melhore nessa questão.. eu também quero que voce melhore a texturas das chaves e melhore as portas que estão trancadas.. o objetivo inicial dessas portas eram ser portas normais com cadeados coloridos dizendo a cor que precisa para liberar, alias quero que voce troque algumas posições das capivarinhas espalhadas pelo mapa, espalhando pelo mapa e pelas salas novas que eu criei.. e eu senti que alguns das salas que coloquei sao meio vazios então quero que algo seja preenchido nelas para não ser tão vazio assim., como armadilhas ou items que pode ser usado contra o monstro ou items que podem liberar meio que armarios espalhados pela essas salas, adicione os armarios para o player procurar dentro de cada gaveta e que tera uma chande de aparecer algum item ou um jumpscare de uma aranha que nem doors que tal?
+
+Melhore os sons dos passos do jogador e da criatura, principalmente durante as perseguições. Quero que eles sejam mais fortes, pesados, encorpados e perceptíveis, transmitindo claramente a proximidade e a urgência da situação. Não se trata apenas de aumentar o volume, mas de aprimorar a qualidade, a presença e o impacto sonoro, sem comprometer o áudio ou causar clipping.
+
+Deixe a música das perseguições muito mais tensa, angustiante e envolvente. Trabalhe melhor as camadas, os pulsos, as frequências, a intensidade e a progressão sonora, criando aquela sensação constante de perigo, nervosismo e ameaça. Quero que a música realmente intensifique o medo e a pressão durante a perseguição.
+
+Corrija e aperfeiçoe o evento de stalking, em que aparece a mensagem "Ele está observando... olhe em volta", para que, quando ele acontecer, o ambiente fique realmente silencioso, suspendendo ou reduzindo os sons que possam quebrar o efeito. A mensagem precisa permanecer na tela tempo suficiente para ser percebida, mesmo que o jogador esteja andando, e não deve desaparecer prematuramente por causa de movimentação, visão ou posicionamento. Garanta que o silêncio seja consistente e que os sons voltem normalmente após o evento.
